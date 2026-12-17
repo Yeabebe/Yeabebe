@@ -88,8 +88,8 @@ Currently, I work on **Artificial General Intelligence at iCog Labs**, while con
 ## Connect With Me
 
 * LinkedIn: https://www.linkedin.com/in/yeabsera-abebe-1a2535297/
+* Portfolio: https://yeab-personal-site.vercel.app/
 * Mindplex: https://magazine.mindplex.ai/profile/yeabsera
-* Portfolio: Coming soon...
 
 ---
 
